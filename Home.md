@@ -1,1 +1,1 @@
-Welcome to the ocis wiki!
+Welcome to the ownCloud Infinite Scale wiki!
