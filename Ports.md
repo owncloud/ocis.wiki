@@ -2,7 +2,7 @@ A user may have many extensions on the same machine, so to make that easier each
 
 Feel free to grab the next free port range when developing your extension, preferably before publicly announcing it. If you’re not ready to release yet, putting your username is fine.
 
-This is a registry to make our users' lives a little easier, not a commitment to develop particular extensions. For extensions for internal usage we recommend using ports outside of the range of default port allocations.
+This is a registry to make our users' lives a little easier, not a commitment to develop particular extensions. For extensions for internal usage we recommend using ports outside of the range of default port allocations. We suggest to use the last port as debug/metrics port.
 
 **Please look for open ports on this list (Ctrl+F FREE) before adding a new port range. Thanks!**
 
