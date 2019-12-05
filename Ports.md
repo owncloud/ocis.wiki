@@ -4,6 +4,8 @@ Feel free to grab the next free port number when developing your exporter, prefe
 
 This is a registry to make our users' lives a little easier, not a commitment to develop particular services. For services for internal usage we recommend using ports outside of the range of default port allocations.
 
+**Please look for open ports on this list (Ctrl+F FREE) before adding a new port. Thanks!**
+
 ## Allocations
 
 | Port | Service |
