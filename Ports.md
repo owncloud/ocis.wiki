@@ -10,6 +10,7 @@ This is a registry to make our users' lives a little easier, not a commitment to
 
 | Port range | Service |
 | ---- | ------- |
+| 9000-9010 | [ocis](https://github.com/owncloud/ocis) |
 | 9100-9104 | [phoenix](https://github.com/owncloud/ocis-phoenix) |
 | 9105-9109 | [hello](https://github.com/owncloud/ocis-hello) |
 | 9110-9114 | [ocs](https://github.com/owncloud/ocis-ocs) |
