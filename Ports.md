@@ -21,8 +21,8 @@ This is a registry to make our users' lives a little easier, not a commitment to
 | 9135-9139 | FREE |
 | 9140-9144 | [reva](https://github.com/owncloud/ocis-reva) |
 | 9145-9149 | [reva](https://github.com/owncloud/ocis-reva) |
-| 9150-9154 | FREE |
-| 9155-9159 | FREE |
+| 9150-9154 | [reva](https://github.com/owncloud/ocis-reva) |
+| 9155-9159 | [reva](https://github.com/owncloud/ocis-reva) |
 | 9160-9164 | FREE |
 | 9165-9169 | FREE |
 | 9170-9174 | FREE |
