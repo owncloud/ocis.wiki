@@ -18,7 +18,7 @@ This is a registry to make our users' lives a little easier, not a commitment to
 | 9120-9124 | [graph](https://github.com/owncloud/ocis-graph) |
 | 9125-9129 | [devldap](https://github.com/owncloud/ocis-devldap) |
 | 9130-9134 | [konnectd](https://github.com/owncloud/ocis-konnectd) |
-| 9135-9139 | FREE |
+| 9135-9139 | [graph-explorer](https://github.com/owncloud/ocis-graph-explorer) |
 | 9140-9179 | [reva](https://github.com/owncloud/ocis-reva) |
 | 9180-9184 | FREE |
 | 9185-9189 | FREE |
