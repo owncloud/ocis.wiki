@@ -24,7 +24,7 @@ This is a registry to make our users' lives a little easier, not a commitment to
 | 9185-9189 | FREE |
 | 9190-9194 | FREE |
 | 9195-9199 | FREE |
-| 9200-9204 | [ocis-bridge](https://github.com/owncloud/ocis-bridge) |
+| 9200-9204 | [ocis-proxy](https://github.com/owncloud/ocis-proxy) |
 | 9205-9209 | FREE |
 | 9210-9214 | FREE |
 | 9215-9219 | FREE |
