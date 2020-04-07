@@ -20,11 +20,11 @@ This is a registry to make our users' lives a little easier, not a commitment to
 | 9130-9134 | [konnectd](https://github.com/owncloud/ocis-konnectd) |
 | 9135-9139 | [graph-explorer](https://github.com/owncloud/ocis-graph-explorer) |
 | 9140-9179 | [reva](https://github.com/owncloud/ocis-reva) |
-| 9180-9184 | [ocis-accounts](https://github.com/owncloud/ocis-accounts) |
-| 9185-9189 | [ocis-thumbnails](https://github.com/owncloud/ocis-thumbnails) |
+| 9180-9184 | [accounts](https://github.com/owncloud/ocis-accounts) |
+| 9185-9189 | [thumbnails](https://github.com/owncloud/ocis-thumbnails) |
 | 9190-9194 | [settings](https://github.com/owncloud/ocis-settings) |
 | 9195-9199 | FREE |
-| 9200-9204 | [ocis-proxy](https://github.com/owncloud/ocis-proxy) |
+| 9200-9204 | [proxy](https://github.com/owncloud/ocis-proxy) |
 | 9205-9209 | FREE |
 | 9210-9214 | FREE |
 | 9215-9219 | FREE |
