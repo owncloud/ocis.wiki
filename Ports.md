@@ -23,7 +23,7 @@ This is a registry to make our users' lives a little easier, not a commitment to
 | 9180-9184 | [accounts](https://github.com/owncloud/ocis-accounts) |
 | 9185-9189 | [thumbnails](https://github.com/owncloud/ocis-thumbnails) |
 | 9190-9194 | [settings](https://github.com/owncloud/ocis-settings) |
-| 9195-9199 | [store] (https://github.com/owncloud/ocis-store)|
+| 9195-9199 | [store](https://github.com/owncloud/ocis-store)|
 | 9200-9204 | [proxy](https://github.com/owncloud/ocis-proxy) |
 | 9205-9209 | FREE |
 | 9210-9214 | FREE |
