@@ -25,7 +25,7 @@ This is a registry to make our users' lives a little easier, not a commitment to
 | 9190-9194 | [settings](https://github.com/owncloud/ocis-settings) |
 | 9195-9199 | [store](https://github.com/owncloud/ocis-store)|
 | 9200-9204 | [proxy](https://github.com/owncloud/ocis-proxy) |
-| 9205-9209 | FREE |
+| 9205-9209 | [markdown-editor](https://github.com/owncloud/ocis-markdown-editor) |
 | 9210-9214 | FREE |
 | 9215-9219 | FREE |
 | 9220-9224 | FREE |
