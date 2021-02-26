@@ -29,7 +29,7 @@ This is a registry to make our users' lives a little easier, not a commitment to
 | 9210-9214 | [reva](https://github.com/owncloud/ocis-reva) |
 | 9215-9219 | reva metadata storage |
 | 9220-9224 | [onlyoffice](https://github.com/owncloud/ocis/tree/master/onlyoffice) |
-| 9225-9229 | FREE |
+| 9225-9229 | photoprism (state: PoC) |
 | 9230-9234 | FREE |
 | 9235-9239 | FREE |
 | 9240-9244 | FREE |
