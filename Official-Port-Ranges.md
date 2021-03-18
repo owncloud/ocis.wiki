@@ -34,7 +34,7 @@ This is a registry to make our users' lives a little easier, not a commitment to
 | 9235-9239 | FREE |
 | 9240-9244 | FREE |
 | 9245-9249 | FREE |
-| 9250-9254 | FREE |
+| 9250-9254 | oCIS Runtime |
 | 9255-9259 | FREE |
 | 9260-9264 | FREE |
 | 9265-9269 | FREE |
