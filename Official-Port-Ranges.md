@@ -30,7 +30,7 @@ This is a registry to make our users' lives a little easier, not a commitment to
 | 9215-9219 | reva metadata storage |
 | 9220-9224 | [onlyoffice](https://github.com/owncloud/ocis/tree/master/onlyoffice) |
 | 9225-9229 | photoprism (state: PoC) |
-| 9230-9234 | FREE |
+| 9230-9234 | [nats](https://github.com/owncloud/ocis/tree/master/nats) | |
 | 9235-9239 | idm TBD |
 | 9240-9244 | FREE |
 | 9245-9249 | FREE |
